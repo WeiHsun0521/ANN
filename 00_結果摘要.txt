@@ -1,0 +1,13 @@
+ANN 迴歸作業參考成果
+Train / valid / test = 60% / 20% / 20%
+調整 ANN 架構只使用 validation，未使用 test
+驗證集架構比較
+  Hidden_Units Validation_RMSE
+1            3        52.65467
+2            6        65.50967
+3           10        81.91700
+最終測試集評估
+              Model     RMSE      MAE   Test_R2
+1 Linear Regression 55.97052 47.36943 0.5264952
+2               ANN 59.52852 48.12356 0.4643812
+本研究僅適用統計教學，非臨床預測工具。
